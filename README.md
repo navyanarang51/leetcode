@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1068-product-sales-analysis-i](https://github.com/navyanarang51/leetcode/tree/master/1068-product-sales-analysis-i) |
 | [1070-product-sales-analysis-iii](https://github.com/navyanarang51/leetcode/tree/master/1070-product-sales-analysis-iii) |
 | [1148-article-views-i](https://github.com/navyanarang51/leetcode/tree/master/1148-article-views-i) |
+| [1527-patients-with-a-condition](https://github.com/navyanarang51/leetcode/tree/master/1527-patients-with-a-condition) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/navyanarang51/leetcode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1661-average-time-of-process-per-machine](https://github.com/navyanarang51/leetcode/tree/master/1661-average-time-of-process-per-machine) |
 | [1667-fix-names-in-a-table](https://github.com/navyanarang51/leetcode/tree/master/1667-fix-names-in-a-table) |
