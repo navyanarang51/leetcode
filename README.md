@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1661-average-time-of-process-per-machine](https://github.com/navyanarang51/leetcode/tree/master/1661-average-time-of-process-per-machine) |
 | [1667-fix-names-in-a-table](https://github.com/navyanarang51/leetcode/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/navyanarang51/leetcode/tree/master/1683-invalid-tweets) |
+| [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/navyanarang51/leetcode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/navyanarang51/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/navyanarang51/leetcode/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/navyanarang51/leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
